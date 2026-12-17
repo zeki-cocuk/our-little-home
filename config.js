@@ -1,5 +1,5 @@
-// Supabase projenizi oluşturduktan sonra bu iki alanı doldurun.
+
 window.OLH_CONFIG = {
-  supabaseUrl: "SUPABASE_PROJECT_URL",
-  supabaseAnonKey: "SUPABASE_ANON_KEY"
+  supabaseUrl: "https://xmbyepsafzkvymujsfcp.supabase.co",
+  supabaseAnonKey: "sb_publishable_9SHQHAnM24QK_3NyYaH7Eg_uOo8-qHh"
 };
